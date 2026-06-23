@@ -1,0 +1,37 @@
+# Sample brand data file for Content Gate
+# Replace with your actual brand data.
+
+brand:
+  name: "示例品牌"
+  tagline: "天然 · 东方 · 疗愈"
+
+products:
+  - id: wood_vitality
+    name: "木·生机"
+    wuxing: "木"
+    scents: ["尤加利", "迷迭香", "柠檬"]
+    scent_description: "尤加利的清新穿透感，混合迷迭香的草本气息，尾调留下一丝柠檬的明亮。"
+    energy: "生长、舒展、向上"
+    scenes: ["提神", "专注", "创作"]
+    audience: "25-35岁工作疲惫的女性"
+    price: "¥128"
+    format: "藤条香薰"
+    forbidden_terms: ["松林", "松木"]
+    standard_phrases:
+      scent_profile: "尤加利+迷迭香+柠檬"
+      scene_profile: "提神/加班"
+
+  - id: water_healing
+    name: "水·疗愈"
+    wuxing: "水"
+    scents: ["薰衣草", "洋甘菊", "佛手柑"]
+    scent_description: "薰衣草的温柔包裹，洋甘菊的舒缓安抚，佛手柑的明亮收尾。"
+    energy: "柔韧、包容、治愈"
+    scenes: ["放松", "助眠"]
+    audience: "压力大、睡眠质量低的都市人群"
+    price: "¥138"
+    format: "藤条香薰"
+    forbidden_terms: ["甜腻", "冲鼻"]
+    standard_phrases:
+      scent_profile: "薰衣草+洋甘菊+佛手柑"
+      scene_profile: "放松/助眠"
