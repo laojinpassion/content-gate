@@ -82,6 +82,13 @@ Each validation produces a **score** (0-100) with clear error/warning breakdown.
 3. **Layered Defense** — Each layer (slot → inject → correct → validate → gate) has one job
 4. **Fail Safe** — Reject, don't guess. When uncertain, block and report
 
+## Documentation
+
+- [Architecture Overview](docs/architecture.md) — system design and pipeline flow
+- [CONTRIBUTING.md](CONTRIBUTING.md) — development setup and guidelines
+- [CHANGELOG.md](CHANGELOG.md) — version history
+- [SECURITY.md](SECURITY.md) — security policy
+
 ## License
 
 MIT

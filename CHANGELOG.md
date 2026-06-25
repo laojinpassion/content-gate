@@ -13,6 +13,13 @@
 - CLI entry point for batch validation
 - Example brand data and usage scripts
 
+### Added
+
+- GitHub Actions CI workflow (Python 3.10-3.12)
+- Architecture documentation (`docs/architecture.md`)
+- Code of Conduct (`CODE_OF_CONDUCT.md`)
+- Security policy (`SECURITY.md`)
+
 ### Initial Release
 
 Core zero-deviation content production pipeline extracted from production use.
